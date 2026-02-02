@@ -1,0 +1,62 @@
+@import "../utils/colors";
+@import "../utils/variables";
+@import "../utils/mixins";
+.hero {
+  text-align: center;
+
+  &__box {
+    display: flex;
+    flex-flow: column nowrap;
+    align-items: start;
+    gap: 32px;
+    flex-grow: 1;
+    flex-basis: 0;
+    width: 453px;
+    height: 481px;
+  }
+
+  &__content {
+    margin: 0 auto;
+    padding: 160px 0;
+    display: flex;
+    justify-content: space-between;
+    gap: 180px;
+    margin: 0 310px;
+  }
+  &__subtitle {
+    @include text($font-family, 700, 23px, 130%, 0.04em, $white);
+    text-transform: capitalize;
+  }
+
+  &__title {
+    @include text($font-family, 700, 90px, 130%, 0.04em, $first-color);
+    text-transform: capitalize;
+    margin-bottom: 2rem;
+    text-align: left;
+  }
+
+  &__text {
+    @include text($second-family, 400, 16px, 175%, 0.04em, $smallT-color);
+    text-align: left;
+  }
+  &__img {
+    max-width: 667px;
+    width: 100%;
+    height: auto;
+  }
+
+  &__button {
+    background-color: $first-color;
+    color: #0c0b08;
+    padding: 1rem 2.5rem;
+    border: none;
+    font-family: $second-family;
+    font-weight: 600;
+    cursor: pointer;
+    transition: opacity 0.3s;
+
+    &:hover {
+      opacity: 0.9;
+    }
+  }
+}

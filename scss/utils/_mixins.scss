@@ -1,0 +1,77 @@
+@import "./colors";
+@mixin text(
+  $fontF: $second-family,
+  $fontW: 400,
+  $fontS: 16px,
+  $fontH: 175%,
+  $letterS: 0.04em,
+  $color: $white
+) {
+  font-family: $fontF;
+  font-weight: $fontW;
+  font-size: $fontS;
+  line-height: $fontH;
+  letter-spacing: $letterS;
+  color: $color;
+}
+
+@mixin transition($time: 0.5s) {
+  transition: $time;
+}
+
+@mixin title(
+  $fontF: $font-family,
+  $fontW: 600,
+  $fontS: 64px,
+  $fontH: 130%,
+  $letterS: 0.03em,
+  $textT: capitalize,
+  $color: $first-color
+) {
+  font-family: $fontF;
+  font-weight: $fontW;
+  font-size: $fontS;
+  line-height: $fontH;
+  letter-spacing: $letterS;
+  text-transform: $textT;
+  color: $color;
+}
+
+@mixin flex($display) {
+  display: $display;
+}
+
+@mixin padding-section-bottom($size) {
+  padding-bottom: $size;
+}
+
+@mixin section-description($color) {
+  font-family: $second-family;
+  font-style: italic;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 175%;
+  letter-spacing: 0.04em;
+  color: $color;
+}
+
+@mixin text(
+  $fontF: $font-family,
+  $fontW: 400,
+  $fontS: 16px,
+  $fontH: 2px,
+  $letterS: 0.04em,
+  $color: $white
+) {
+  font-family: $fontF;
+  font-weight: $fontW;
+  font-size: $fontS;
+
+  line-height: $fontH;
+  letter-spacing: $letterS;
+  color: $color;
+}
+
+@mixin transition($time: 0.5s) {
+  transition: $time;
+}

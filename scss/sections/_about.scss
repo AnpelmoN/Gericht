@@ -1,0 +1,57 @@
+@import "../utils/colors";
+@import "../utils/variables";
+@import "../utils/mixins";
+
+.about {
+  background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
+    url("../../img/background/aboutBg.png");
+  background-size: cover;
+  background-position: center;
+  padding: 120px 0 136px 0;
+  &__container {
+    padding: 120px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 96px;
+  }
+  &__title {
+    @include text($font-family, 600, 64px, 130%, 0.03em, $first-color);
+    text-transform: capitalize;
+    text-align: right;
+    margin: 0;
+  }
+  &__card {
+    max-width: 523px;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 32px;
+
+    &:nth-child(3) {
+      align-items: flex-start;
+      padding-left: 96px;
+    }
+    &:first-child {
+      padding-right: 74px;
+    }
+    &:first-child .spoon {
+      transform: rotate(180deg);
+    }
+    &:first-child .about__text {
+      text-align: end;
+    }
+  }
+  &__text {
+    @include text($second-family, 400, 16px, 175%, 0.04em, $smallT-color);
+  }
+  &__button {
+    @include text($font-family, 700, 16px, 175%, 0.04em, $bg-color);
+    padding: 8px 32px;
+    width: 141px;
+    height: 44px;
+    background: $first-color;
+    border-style: none;
+  }
+}

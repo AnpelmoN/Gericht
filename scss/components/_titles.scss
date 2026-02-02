@@ -1,0 +1,12 @@
+@import "../utils/colors";
+@import "../utils/mixins";
+@import "../utils/variables";
+
+.title {
+  @include title();
+  text-align: center;
+}
+.subtitle {
+  @include title($fontW: 600, $fontS: 23px, $color: $white);
+  text-align: center;
+}

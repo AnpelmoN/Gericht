@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gericht</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+    />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,300..700;1,300..700&family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/reset.css" />
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <a href="#" class="scroll__down">
+      <svg width="1" height="61">
+        <use href="./svg/symbol-defs.svg#line-down"></use></svg
+      >SCROLL
+    </a>
+
+    <header class="header">
+      <div class="container">
+        <nav class="header__nav">
+          <svg class="header__logo">
+            <use href="./svg/symbol-defs.svg#icon-Logo"></use>
+          </svg>
+
+          <ul class="header__nav-list">
+            <li class="header__nav-item">
+              <a href="#" class="header__link">Home</a>
+            </li>
+            <li class="header__nav-item">
+              <a href="#" class="header__link">Pages</a>
+            </li>
+            <li class="header__nav-item">
+              <a href="#" class="header__link">Contact Us</a>
+            </li>
+            <li class="header__nav-item">
+              <a href="#" class="header__link">Blog</a>
+            </li>
+            <li class="header__nav-item">
+              <a href="#" class="header__link">Lending</a>
+            </li>
+          </ul>
+
+          <div class="header__nav-reg">
+            <a href="#" class="header__reg">Login / Registration</a>
+            <svg class="header__line">
+              <use href="./svg/symbol-defs.svg#icon-Line"></use>
+            </svg>
+            <a href="#" class="header__reg">Book Table</a>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="hero__container">
+        <div class="hero__content">
+          <ul class="hero__box">
+            <li><h3 class="hero__subtitle">Chase the new Flavour</h3></li>
+            <li>
+              <svg class="spoon">
+                <use href="./svg/symbol-defs.svg#icon-Vector"></use>
+              </svg>
+            </li>
+            <li><h1 class="title">The Key To Fine Dining</h1></li>
+            <li>
+              <p class="hero__text">
+                Sit tellus lobortis sed senectus vivamus molestie. Condimentum
+                volutpat morbi facilisis quam scelerisque sapien. Et, penatibus
+                aliquam amet tellus.
+              </p>
+            </li>
+            <li><button class="hero__button">Explore More</button></li>
+          </ul>
+          <div class="hero__img">
+            <img src="./img/Hero img.png" alt="egg" />
+          </div>
+        </div>
+
+        <div class="pagination">
+          <span class="pagination__numbers">01 — 02 01 04</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="about">
+      <div class="about__container">
+        <div class="about__card" data-aos="fade-right">
+          <h2 class="title">About Us</h2>
+          <svg class="spoon">
+            <use href="./svg/symbol-defs.svg#icon-Vector"></use>
+          </svg>
+          <p class="about__text">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quis
+            pharetra adipiscing ultrices vulputate posuere tristique. In sed
+            odio nec aliquet eu proin mauris et.
+          </p>
+          <button class="about__button">Keep More</button>
+        </div>
+        <div data-aos="fade-up">
+          <img class="about__img" src="./img/knife.webP" alt="knife" />
+        </div>
+
+        <div class="about__card" data-aos="fade-left">
+          <h2 class="title">Our History</h2>
+          <svg class="spoon">
+            <use href="./svg/symbol-defs.svg#icon-Vector"></use>
+          </svg>
+          <p class="about__text">
+            Adipiscing tempus ullamcorper lobortis odio tellus arcu volutpat.
+            Risus placerat morbi volutpat habitasse interdum mi aliquam In sed
+            odio nec aliquet.
+          </p>
+          <button class="about__button">Keep More</button>
+        </div>
+      </div>
+    </section>
+    <section class="reservation">
+      <div class="reservation__container">
+        <div class="reservation__box">
+          <div class="reservation__box--title">
+            <p class="reservation__title">Reservation</p>
+            <svg width="40" height="9" viewBox="0 0 40 9" fill="none">
+              <use href="./svg/symbol-defs.svg#icon-Vector"></use>
+            </svg>
+            <h2 class="title">Book A Table</h2>
+          </div>
+          <form action="" class="reservation__box--form">
+            <select class="reservation__count select" name="select-count" id="">
+              <option value="1">1 Person</option>
+              <option value="2">2 People</option>
+              <option value="3">3 People</option>
+              <option value="4">4 People</option>
+              <option value="5">5 People</option>
+            </select>
+            <input class="reservation__date" type="date" />
+            <select class="reservation__time select" name="select-time" id="">
+              <option value="11">11 AM</option>
+              <option value="12">12 AM</option>
+              <option value="13">13 AM</option>
+              <option value="14">14 AM</option>
+            </select>
+          </form>
+          <button class="reservation__button">Book Now</button>
+        </div>
+      </div>
+    </section>
+    <section class="menu">
+      <div class="menu__container">
+        <ul class="menu__items">
+          <li class="menu__item">
+            <a href="#" class="menu__link">Bar Menu</a>
+          </li>
+          <li class="menu__item">
+            <a href="#" class="menu__link">Food Menu</a>
+          </li>
+          <li class="menu__item">
+            <a href="#" class="menu__link">Desserts Menu</a>
+          </li>
+        </ul>
+      </div>
+      <svg width="146" height="146">
+        <use href="./svg/symbol-defs.svg#two-spoon-icon"></use>
+      </svg>
+    </section>
+    <section class="review">
+      <div class="container">
+        <div class="review__container">
+          <div class="review__name">
+            <p class="subtitle">Testimony</p>
+            <svg
+              class="review__icon spoon"
+              width="40"
+              height="9"
+              viewBox="0 0 40 9"
+              fill="none"
+            >
+              <use href="./svg/symbol-defs.svg#icon-Vector"></use>
+            </svg>
+            <h2 class="title">Happy customers</h2>
+          </div>
+          <ul class="review__list">
+            <li class="review__item">
+              <img
+                src="./img/review/person1.webp"
+                alt="person"
+                class="review__img"
+              />
+              <div class="review__text">
+                <p class="review__description">
+                  Lorem ipsum dolor sit amet, consectetur adipiscing sit. auctor
+                  sit iaculis in arcu. Vulputate nulla lobortis mauris eget sit.
+                  Nulla scelerisque scelerisque congue.
+                </p>
+                <h4 class="review__name--surname">Wade Warren</h4>
+                <h5 class="review__profession">Sommelier</h5>
+              </div>
+            </li>
+            <li class="review__item">
+              <img
+                src="./img/review/person2.webp"
+                alt="person"
+                class="review__img"
+              />
+              <div class="review__text">
+                <p class="review__description">
+                  Lorem ipsum dolor sit amet, consectetur adipiscing sit. auctor
+                  sit iaculis in arcu. Vulputate nulla lobortis mauris eget sit.
+                  Nulla scelerisque scelerisque congue.
+                </p>
+                <h4 class="review__name--surname">Jane Cooper</h4>
+                <h5 class="review__profession">Chef</h5>
+              </div>
+            </li>
+            <li class="review__item">
+              <img
+                src="./img/review/person3.webp"
+                alt="person"
+                class="review__img"
+              />
+              <div class="review__text">
+                <p class="review__description">
+                  Lorem ipsum dolor sit amet, consectetur adipiscing sit. auctor
+                  sit iaculis in arcu. Vulputate nulla lobortis mauris eget sit.
+                  Nulla scelerisque scelerisque congue.
+                </p>
+                <h4 class="review__name--surname">Robert Fox</h4>
+                <h5 class="review__profession">Chef</h5>
+              </div>
+            </li>
+            <li class="review__item">
+              <img
+                src="./img/review/person4.webp"
+                alt="person"
+                class="review__img"
+              />
+              <div class="review__text">
+                <p class="review__description">
+                  Lorem ipsum dolor sit amet, consectetur adipiscing sit. auctor
+                  sit iaculis in arcu. Vulputate nulla lobortis mauris eget sit.
+                  Nulla scelerisque scelerisque congue.
+                </p>
+                <h4 class="review__name--surname">Brooklyn Simmons</h4>
+                <h5 class="review__profession">Caterer</h5>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <section class="special">
+      <div class="container">
+        <ul class="special__container">
+          <li><h3 class="special__subtitle">Menu that fits you palatte</h3></li>
+          <li>
+            <svg class="spoon">
+              <use href="./svg/symbol-defs.svg#icon-Vector"></use>
+            </svg>
+          </li>
+          <li><h1 class="special__title">Today’s Special</h1></li>
+          <li>
+            <ul class="special__menu--wine-beer">
+              <li><h2 class="special__title--menu">Wine & Beer</h2></li>
+              <li>
+                <div class="text">
+                  <p class="special__name">Chapel Hill Shiraz</p>
+                  <p class="special__suranme">AU | Bottle</p>
+                </div>
+                <div class="special__line"></div>
+                <p class="special__price">$56</p>
+              </li>
+              <li>
+                <div class="text">
+                  <p class="special__name">Catena Malbec</p>
+                  <p class="special__suranme">AR | Bottle</p>
+                </div>
+                <div class="special__line"></div>
+                <p class="special__price">$59</p>
+              </li>
+              <li>
+                <div class="text">
+                  <p class="special__name">La Vieille Rosé</p>
+                  <p class="special__suranme">FR | 750 ml</p>
+                </div>
+                <div class="special__line"></div>
+                <p class="special__price">$44</p>
+              </li>
+              <li>
+                <div class="text">
+                  <p class="special__name">Rhino Pale Ale</p>
+                  <p class="special__suranme">CA | 750 ml</p>
+                </div>
+                <div class="special__line"></div>
+                <p class="special__price">$31</p>
+              </li>
+              <li>
+                <div class="text">
+                  <p class="special__name">Irish Guinness</p>
+                  <p class="special__suranme">IE | 750 ml</p>
+                </div>
+                <div class="special__line"></div>
+                <p class="special__price">$26</p>
+              </li>
+            </ul>
+          </li>
+          <li><img src="./img/special/cocktail.webp" alt="Cocktail" /></li>
+          <li>
+            <ul class="special__menu--cocktails">
+              <li><h2 class="special__title--menu">Cocktails</h2></li>
+              <li>
+                <div class="text">
+                  <p class="special__name">Aperol Spritz</p>
+                  <p class="special__suranme">
+                    Aperol | Villa Marchesi prosecco | soda | 30ml
+                  </p>
+                </div>
+                <div class="special__line"></div>
+                <p class="special__price">$20</p>
+              </li>
+              <li>
+                <div class="text">
+                  <p class="special__name">Dark 'N' Stormy</p>
+                  <p class="special__suranme">
+                    Dark rum | Ginger beer | Slice of lime.
+                  </p>
+                </div>
+                <div class="special__line"></div>
+                <p class="special__price">$16</p>
+              </li>
+              <li>
+                <div class="text">
+                  <p class="special__name">Daiquiri</p>
+                  <p class="special__suranme">Rum | Citrus juice | Sugar</p>
+                </div>
+                <div class="special__line"></div>
+                <p class="special__price">$10</p>
+              </li>
+              <li>
+                <div class="text">
+                  <p class="special__name">Old Fashioned</p>
+                  <p class="special__suranme">
+                    Bourbon | Brown sugar | Angostura Bitters
+                  </p>
+                </div>
+                <div class="special__line"></div>
+                <p class="special__price">$31</p>
+              </li>
+              <li>
+                <div class="text">
+                  <p class="special__name">Negroni</p>
+                  <p class="special__suranme">
+                    Gin | Sweet Vermouth | Campari | Orange garnish
+                  </p>
+                </div>
+                <div class="special__line"></div>
+                <p class="special__price">$26</p>
+              </li>
+            </ul>
+          </li>
+          <button class="button">View More</button>
+        </ul>
+      </div>
+    </section>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init();
+    </script>
+  </body>
+</html>

@@ -1,0 +1,18 @@
+@import "../utils/colors";
+@import "../utils/variables";
+@import "../utils/mixins";
+
+.special {
+  &__container {
+    @extend %flex;
+  }
+  &__subtitle {
+    font-family: $font-family;
+    font-weight: 700;
+    font-size: 23px;
+    line-height: 130%;
+    letter-spacing: 0.04em;
+    text-transform: capitalize;
+    color: $ffffff;
+  }
+}

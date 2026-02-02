@@ -1,0 +1,37 @@
+@import "../utils/colors";
+@import "../utils/variables";
+@import "../utils/mixins";
+@import "../utils/placeholders";
+.menu {
+  padding: 261px 145px;
+  background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
+    url("../../img/background/whiskey.webp");
+  background-size: 1920px auto;
+  background-position: top 0 right calc(50% - 0px);
+  background-repeat: no-repeat;
+
+  &__items {
+    display: flex;
+    flex-direction: column;
+    gap: 64px;
+    width: 378px;
+    height: 377px;
+  }
+
+  &__link {
+    font-family: $font-family;
+    font-weight: 600;
+    // font-size: 54px + 10px;
+    // font-size: 2em * 2;
+    font-size: calc(2em + 120%);
+    line-height: 130%;
+    letter-spacing: 0.03em;
+    text-transform: capitalize;
+    text-decoration-skip-ink: none;
+    color: $white;
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+}
